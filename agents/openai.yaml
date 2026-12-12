@@ -1,0 +1,14 @@
+interface:
+  display_name: Prompt Adjuster
+  short_description: Reescreva prompts com metas ousadas e provas de limite
+  default_prompt: Use $prompt-adjuster para tornar este prompt mais ambicioso e devolver
+    apenas a versão final.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
